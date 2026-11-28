@@ -14,6 +14,7 @@
 <meta property="og:locale" content="ru_RU">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e7a3d'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EBr%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<!-- SITE_VERIFICATION: при подключении РСЯ / Яндекс.Вебмастера вставьте сюда meta-тег подтверждения -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -34,7 +35,7 @@
     {
       "@type": "Question",
       "name": "Какие налоги удерживаются с зарплаты в Беларуси в 2026 году?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Работник уплачивает взнос в ФСЗН — 1% от начисленной зарплаты, и подоходный налог — 13% с налоговой базы (доход минус 1% ФСЗН минус положенные вычеты). Наниматель дополнительно платит 34% в ФСЗН и 6% в Белгосстрах — эти суммы из зарплаты работника не удерживаются." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Работник уплачивает взнос в ФСЗН — 1% от начисленной зарплаты, и подоходный налог — 13% с налоговой базы (доход минус 1% ФСЗН минус положенные вычеты). Наниматель дополнительно платит 34% в ФСЗН и около 0,6% в Белгосстрах — эти суммы из зарплаты работника не удерживаются." }
     },
     {
       "@type": "Question",
@@ -67,6 +68,7 @@
     <a class="logo" href="./">НАЛОГИ<span>·</span>BY</a>
     <nav class="header-nav">
       <a href="#calc">Калькулятор</a>
+      <a href="#tools">Все калькуляторы</a>
       <a href="#spravka">Справка</a>
       <a href="#faq">Вопросы</a>
     </nav>
@@ -78,8 +80,11 @@
 
   <section class="hero">
     <h1>Калькулятор налогов Беларуси&nbsp;2026</h1>
-    <p class="hero-sub">Зарплата <b>gross&nbsp;→&nbsp;net</b> и обратно · налог на профессиональный доход (<b>НПД</b>) · прогрессивная шкала <b>13&nbsp;/&nbsp;25&nbsp;/&nbsp;30%</b> для сверхдоходов. Все ставки и вычеты — по Налоговому кодексу РБ с изменениями от 01.01.2026.</p>
+    <p class="hero-sub">Зарплата <b>gross&nbsp;→&nbsp;net</b> и обратно · налог на профессиональный доход (<b>НПД</b>) · прогрессивная шкала <b>13&nbsp;/&nbsp;25&nbsp;/&nbsp;30%</b> для сверхдоходов. Все ставки и вычеты — по Налоговому кодексу РБ с изменениями от 01.01.2026. Ещё пять калькуляторов — больничный, отпускные, кредит, вклад и НДС — в разделе <a href="#tools">«Все калькуляторы»</a>.</p>
   </section>
+
+  <!-- AD_SLOT_TOP: рекламный блок РСЯ №1 — вставьте код блока внутрь div#ad-top -->
+  <div class="ad-slot" id="ad-top"></div>
 
   <section id="calc" class="card calc-card">
     <div class="tabs" role="tablist">
@@ -238,12 +243,25 @@
     </div>
   </section>
 
+  <!-- ================= ВСЕ КАЛЬКУЛЯТОРЫ ================= -->
+  <section id="tools" class="content-block">
+    <h2>Все калькуляторы Беларуси — 2026</h2>
+    <div class="tools-grid">
+      <a class="tool-card" href="#calc"><span class="tool-ico">💼</span><b>Зарплата gross ↔ net</b><span>Подоходный 13%, ФСЗН 1%, вычеты 216/63/120 руб., НПД и сверхдоходы 13/25/30%</span></a>
+      <a class="tool-card" href="bolnichny.html"><span class="tool-ico">🤒</span><b>Больничный 2026</b><span>Новые правила с 08.01.2026: 80% / 100% по страховому стажу, период 18 месяцев</span></a>
+      <a class="tool-card" href="otpusknye.html"><span class="tool-ico">🏖</span><b>Отпускные</b><span>Среднедневной ÷ 29,7: начислено и на руки после 13% и 1%</span></a>
+      <a class="tool-card" href="kredit.html"><span class="tool-ico">🏦</span><b>Кредит</b><span>Аннуитетный платёж, переплата и полный график по месяцам в BYN</span></a>
+      <a class="tool-card" href="vklad.html"><span class="tool-ico">💰</span><b>Вклад</b><span>Капитализация, пополнения, итоговый доход и налог на проценты</span></a>
+      <a class="tool-card" href="nds.html"><span class="tool-ico">🧮</span><b>НДС</b><span>Выделить или начислить: 20%, 10%, 25% (услуги электросвязи)</span></a>
+    </div>
+  </section>
+
   <!-- ================= СПРАВКА ================= -->
   <section id="spravka" class="content-block">
     <h2>Как рассчитывается подоходный налог в Беларуси в 2026 году</h2>
     <p>С заработной платы работника удерживаются два платежа: <b>взнос в ФСЗН — 1%</b> и <b>подоходный налог — 13%</b>. Формула расчёта «на руки»:</p>
     <p class="formula">net = gross − gross × 1% − (gross − gross × 1% − вычеты) × 13%</p>
-    <p>Наниматель сверх зарплаты платит 34% в ФСЗН и 6% в Белгосстрах — на сумму «на руки» это не влияет, но именно поэтому рабочая сила стоит работодателю примерно в 1,47 раза больше начисленной зарплаты.</p>
+    <p>Наниматель сверх зарплаты платит 34% в ФСЗН и, как правило, 0,6% в Белгосстрах (тариф зависит от класса профессионального риска) — на сумму «на руки» это не влияет, но именно поэтому рабочая сила стоит работодателю примерно в 1,35 раза больше начисленной зарплаты.</p>
 
     <h3>Стандартные налоговые вычеты в 2026 году</h3>
     <table class="info-table">
@@ -272,6 +290,9 @@
     <h3>НПД для самозанятых</h3>
     <p>Налог на профессиональный доход заменяет подоходный налог, единый налог и взносы в ФСЗН. Ставки: <b>10%</b> — с доходов от физлиц и иностранных заказчиков; <b>20%</b> — с доходов от белорусских организаций и ИП сверх 60 000 руб. нарастающим итогом за год. Получатели пенсии фактически платят <b>4% и 8%</b>. С <b>1 июля 2026 года</b> введён минимальный платёж — <b>45 руб. в месяц</b> (18 руб. для пенсионеров): его придётся платить даже в месяцы без выручки, поэтому при нерегулярном доходе НПД может быть невыгоден — «точка безубыточности» при ставке 10% составляет 450 руб. дохода в месяц.</p>
   </section>
+
+  <!-- AD_SLOT_BOTTOM: рекламный блок РСЯ №2 — вставьте код блока внутрь div#ad-bottom -->
+  <div class="ad-slot" id="ad-bottom"></div>
 
   <!-- ================= FAQ ================= -->
   <section id="faq" class="content-block">
@@ -312,8 +333,9 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p><b>Налоги·BY</b> — бесплатный справочный калькулятор. Данные актуальны на октябрь 2026 года (НК РБ, Закон № 127-З от 30.12.2025). Расчёты не являются юридической или бухгалтерской консультацией.</p>
-    <p class="footer-links">Источники: <a href="https://nalog.gov.by/individuals/income_taxation/tax_deductions/" rel="noopener" target="_blank">налоговые вычеты</a> · <a href="https://nalog.gov.by/professional_income_tax/" rel="noopener" target="_blank">НПД</a> · <a href="https://pravo.by" rel="noopener" target="_blank">pravo.by</a></p>
+    <p><b>Налоги·BY</b> — бесплатный справочный калькулятор. Данные актуальны на ноябрь 2026 года (НК РБ, Закон № 127-З от 30.12.2025). Расчёты не являются юридической или бухгалтерской консультацией.</p>
+    <p class="footer-links">Калькуляторы: <a href="./">зарплата и налоги</a> · <a href="bolnichny.html">больничный</a> · <a href="otpusknye.html">отпускные</a> · <a href="kredit.html">кредит</a> · <a href="vklad.html">вклад</a> · <a href="nds.html">НДС</a></p>
+    <p class="footer-links"><a href="about.html">О проекте</a> · <a href="privacy.html">Конфиденциальность</a> · Источники: <a href="https://nalog.gov.by/individuals/income_taxation/tax_deductions/" rel="noopener" target="_blank">налоговые вычеты</a> · <a href="https://nalog.gov.by/professional_income_tax/" rel="noopener" target="_blank">НПД</a> · <a href="https://pravo.by" rel="noopener" target="_blank">pravo.by</a></p>
   </div>
 </footer>
 
